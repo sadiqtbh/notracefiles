@@ -69,9 +69,9 @@ No uploads. Files are cleaned on your device.
 
 Install from the Microsoft Store (Windows). See the app page for other platforms.
 
-## Source code status
+## Source code
 
-Source code publishing is in progress — this repository does not contain the app source yet. It currently holds the project website under the MIT license; the app source tree will be added here.
+The desktop app source is in this repository: `main.py` (entry point), `core/` (metadata inspection + cleaning engine), `gui/` (WebView2 interface + CustomTkinter fallback), `assets/web/` (desktop UI) and `tests/`. See [BUILDING.md](BUILDING.md) to run or build it. The project website lives under `website/`. Android edition source is not in this repository yet.
 
 ## Official links
 
