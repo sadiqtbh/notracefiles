@@ -22,6 +22,16 @@ Install from the Microsoft Store (Windows). See the app page for other platforms
 
 Source code publishing is in progress — this repository does not contain the app source yet. It currently holds the project website under the MIT license; the app source tree will be added here.
 
+## Official links
+
+- Official website: https://notracefiles.app
+- Press kit: https://notracefiles.app/presskit
+- App page: https://sadiqtbh.dev/apps/notracefiles
+- Microsoft Store: https://apps.microsoft.com/detail/9N2R2KZL33NG
+- Softonic (Android): https://notrace-files.en.softonic.com/android
+- APK.com (Android): https://notracefilesphotoprivacy.apk.com
+- APKPure (Android): https://apkpure.com/notracefiles/dev.sadiqtbh.notracefiles
+
 ## Privacy
 
 No account. No subscription. 100% offline — files are cleaned on your device, nothing is uploaded.
