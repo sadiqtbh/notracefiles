@@ -2,7 +2,11 @@
 
 <img src="https://notracefiles.app/__l5e/assets-v1/dbd4d751-ddcf-49d7-8799-bc1e2f77dc9a/notracefiles-official-logo.png" alt="NoTrace Files icon" width="128" height="128" />
 
-# [Open Source] NoTrace Files
+# NoTrace Files
+
+> [!IMPORTANT]
+> **🌟 100% Open Source & Free** — the full source code is public in this repo under the [MIT license](LICENSE). If it helps you, [⭐ star this repo](https://github.com/sadiqtbh/notracefiles/stargazers) — it really helps other people find it.
+
 **Strip hidden GPS/camera metadata before you share — 100% offline, free.**
 
 Your photo knows where you live. NoTrace Files removes that hidden metadata on your device, with no uploads.
