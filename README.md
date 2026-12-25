@@ -2,8 +2,7 @@
 
 <img src="https://notracefiles.app/__l5e/assets-v1/dbd4d751-ddcf-49d7-8799-bc1e2f77dc9a/notracefiles-official-logo.png" alt="NoTrace Files icon" width="128" height="128" />
 
-# NoTrace Files
-
+# [Open Source] NoTrace Files
 **Strip hidden GPS/camera metadata before you share — 100% offline, free.**
 
 Your photo knows where you live. NoTrace Files removes that hidden metadata on your device, with no uploads.
